@@ -1,2 +1,32 @@
-Welcome to the VSC-ASMtasks wiki!
+# Welcome to the VSC-ASMtasks wiki!
 
+![示例图](pics/2020-07-12-09-20-58.png)
+
+## 目录
+
+- [代码主要工作流程](代码主要工作流程.md)
+- [常用的16位系统模拟软件](#常用的16位系统模拟软件)
+- [常用的汇编语言集成环境](#常用汇编语言集成环境)
+- [参考链接](#参考链接)
+- [汇编开发手册]：还未收集
+
+## 常用的16位系统模拟软件
+
+1. [dosbox](www.dosbox.com):主要面向游戏
+2. Wengier Wu's [vdosplus](http://www.vdosplus.org/)：似乎是面向商用
+3. Jos Schaars' [vdos](http://vdos.info/)
+
+## 常用汇编语言集成环境
+
+- masm
+- [轻松汇编QASM](http://xiazai.sogou.com/detail/34/16/-426173911179108655.html?e=1970):32位程序
+- [masmplus](http://www.aogosoft.com/masmplus/)
+
+## 参考链接
+
+- [dosox官网](www.dosbox.com)
+  - [dosbox 命令行参数的文档](https://www.dosbox.com/wiki/Usage)
+  - [dosbox 命令文档](https://www.dosbox.com/wiki/Commands)
+- [vscode官网](https://code.visualstudio.com)
+  - [vscode tasks任务的帮助文档](https://code.visualstudio.com/docs/editor/tasks#vscode)
+  - [vscode variables变量的帮助文档](https://code.visualstudio.com/docs/editor/variables-reference)
