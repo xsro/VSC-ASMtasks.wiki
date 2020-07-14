@@ -19,7 +19,7 @@
 
 ## 常用汇编语言集成环境
 
-- [masm]
+- [masm](http://xiazai.sogou.com/detail/34/0/111972713791806697.html?e=1970)教学用的一个软件
 - [轻松汇编QASM](http://xiazai.sogou.com/detail/34/16/-426173911179108655.html?e=1970):32位程序
 - [masmplus](http://www.aogosoft.com/masmplus/)
 - [微机接口虚拟实验系统](http://www.vlab.cn/vlab/down.php)集成开发环境
