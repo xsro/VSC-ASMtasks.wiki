@@ -1,4 +1,4 @@
-# Welcome to the VSC-ASMtasks wiki!
+# Welcome to the VSC-ASMtasks wiki
 
 ![示例图](pics/2020-07-12-09-20-58.png)
 
@@ -15,12 +15,14 @@
 1. [dosbox](www.dosbox.com):主要面向游戏
 2. Wengier Wu's [vdosplus](http://www.vdosplus.org/)：似乎是面向商用
 3. Jos Schaars' [vdos](http://vdos.info/)
+4. [msdos player](http://takeda-toshiya.my.coocan.jp/msdos/index.html):日本人开发的在终端中运行模拟环境
 
 ## 常用汇编语言集成环境
 
-- masm
+- [masm]
 - [轻松汇编QASM](http://xiazai.sogou.com/detail/34/16/-426173911179108655.html?e=1970):32位程序
 - [masmplus](http://www.aogosoft.com/masmplus/)
+- [微机接口虚拟实验系统](http://www.vlab.cn/vlab/down.php)集成开发环境
 
 ## 参考链接
 
