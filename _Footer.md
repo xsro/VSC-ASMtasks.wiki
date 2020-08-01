@@ -1,1 +1,3 @@
-VSCode 拓展插件[MASM/TASM](https://marketplace.visualstudio.com/items?itemName=xsro.masm-tasm) | VSCode终端任务 [VSC-ASMtasks](https://github.com/xsro/VSC-ASMtasks)
+- VSCode 拓展插件[MASM/TASM](https://marketplace.visualstudio.com/items?itemName=xsro.masm-tasm) 
+- VSCode终端任务 [VSC-ASMtasks](https://github.com/xsro/VSC-ASMtasks)
+- 微机笔记[pages](https://chenliucx.gitee.io/cltasm/#/)

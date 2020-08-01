@@ -8,13 +8,13 @@
 
 注意请使用TASM进行编译，MASM似乎无法通过。
 
-1. ASCII画图，猜字符，井字棋<https://github.com/hasherezade/asm16_projects>
-2. 贪吃蛇，我还没懂怎么玩<https://github.com/bengabay11/snake>
-3. 弹钢琴<https://github.com/WolfDroid/ASVr_Piano>
-4. 俄罗斯方块(会警告 但是完全可玩)<https://blog.csdn.net/zjbh89757/article/details/53816106>
-5. TASM 8086 Assembly codes for Microprocessors Lab as part of course plan for 3rd Year CSE NIT Trichy<https://github.com/shb9019/TASM-8086-Lab-Codes>
-6. 好像是一个病毒，不敢试<https://github.com/johangardhage/dos-virus>
-7. 文件系统（TASM通过但是有警告信息）<https://github.com/pishangujeniya/file-manager-assembly-tasm>
+1. [asm16_projects](https://github.com/hasherezade/asm16_projects): ASCII画图，猜字符，井字棋
+2. [ASVr_Piano](https://github.com/WolfDroid/ASVr_Piano): 弹钢琴
+3. [snake](https://github.com/bengabay11/snake): 贪吃蛇，我还没懂怎么玩
+4. [RussiaCube](https://blog.csdn.net/zjbh89757/article/details/53816106): 俄罗斯方块(会警告 但是完全可玩)
+5. [TASM-8086-Lab-Codes](https://github.com/shb9019/TASM-8086-Lab-Codes): TASM 8086 Assembly codes for Microprocessors Lab as part of course plan for 3rd Year CSE NIT Trichy
+6. [dos-virus](https://github.com/johangardhage/dos-virus): 好像是一个病毒，不敢试
+7. [file-manager-assembly-tasm](https://github.com/pishangujeniya/file-manager-assembly-tasm): 文件系统（TASM通过但是有警告信息）
 
 ### NASM
 
