@@ -1,9 +1,5 @@
 # How we can use dosbox
 
-## Play games玩游戏
-
-1. [classicdosgames.com](https://www.classicdosgames.com/)
-
 ## 写代码
 
 这里收集了一些有趣的汇编代码，供参考使用。欢迎大家参与编辑整理
@@ -27,3 +23,7 @@
 ## dosbox资源站点
 
 - <https://winworldpc.com/>一个旧系统旧软件的博物馆，它还附带一些其他资源站点[目录](https://winworldpc.com/links)
+
+## Play games玩游戏
+
+[play games](./playgame.md)
