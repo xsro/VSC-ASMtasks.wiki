@@ -26,4 +26,4 @@
 
 ## Play games玩游戏
 
-[play games](./playgame.md)
+[play games](playgame)
